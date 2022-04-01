@@ -2,6 +2,8 @@
 To connect the application with the emulator/car we need to use a broker.
 
 # Functional Requirements
+1. The broker shall be connected to the car.
+2. The broker shall be connected to the application.
 
 
 # Non Functional Requirements 
