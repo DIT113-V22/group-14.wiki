@@ -10,11 +10,14 @@ There needs to be an application that allows the user to send commands to the sm
 5. The app shall be able to detect a QR code present in a captured frame.
 6. The app shall be able to read the information contained in a detected QR code. 
 7. The app shall have a GUI.
+8. The app shall be tested with GitHub actions.
 
 # Non Functional Requirements 
 1. The commands shall be sent to the broker within 2 seconds after input.
 2. The application shall run on Windows 10, MacOS 11 and newer.
 3. The app shall follow conventional UI design patterns.
+4. The app code shall follow common practices and conventions.
+5. The app shall be tested and aims to be bug free.
 
 # Assumptions
 1. The application is connected to the broker.
