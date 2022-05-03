@@ -12,3 +12,9 @@
 
 * [Week 4](https://docs.google.com/presentation/d/11xaebeChlWOzM4dCgleuOOUgkbhMVEk763bJu5k75Kk/edit?usp=sharing)
 > Takeaways: some good feedback and questions from the TAs
+
+
+* [Week 5](https://docs.google.com/presentation/d/1s7Okpi0JAd7IU-wLTGe9bxk9R2k9isYBIFn8q-3ZTSM/edit?usp=sharing)
+> Takeaways: meeting has not taken place
+
+
