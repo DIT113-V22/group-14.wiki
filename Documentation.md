@@ -1,0 +1,1 @@
+[GUI mockup](https://docs.google.com/presentation/d/1SrHGW4eAhuL-4G-y3P0KRYM-HpgYRK7OkYgQqJxowog/edit?usp=sharing)
