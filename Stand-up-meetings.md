@@ -11,10 +11,14 @@
 
 
 * [Week 4](https://docs.google.com/presentation/d/11xaebeChlWOzM4dCgleuOOUgkbhMVEk763bJu5k75Kk/edit?usp=sharing)
-> Takeaways: some good feedback and questions from the TAs
+> Takeaways: Instead of using SQLite we got an example of a no SQL database instead, firebase which we will look into. Be sure to add our assumptions regarding our server.
+
+> Keep the code close to who is executing what when we have different systems like android studio, arduino etc. For example, whose responsibility is it to stop the car, the car itself or the application?
+
 
 
 * [Week 5](https://docs.google.com/presentation/d/1s7Okpi0JAd7IU-wLTGe9bxk9R2k9isYBIFn8q-3ZTSM/edit?usp=sharing)
-> Takeaways: meeting has not taken place
+> Takeaways: Look over user stories to make user they are easy to understand and in the correct category(functional/non functional). Look into backlog.
+
 
 
