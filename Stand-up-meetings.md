@@ -18,7 +18,13 @@
 
 
 * [Week 5](https://docs.google.com/presentation/d/1s7Okpi0JAd7IU-wLTGe9bxk9R2k9isYBIFn8q-3ZTSM/edit?usp=sharing)
-> Takeaways: Look over user stories to make user they are easy to understand and in the correct category(functional/non functional). Look into backlog.
+> Takeaways: Look over user stories to make user they are easy to understand and in the correct category(functional/non functional). 
+
+> Organize user stories per milestone
+
+> No CI requirement for the database as far as we understand
+
+> Try testing with a physical android phone to allow for the computer to focus on the emulator part
 
 
 
