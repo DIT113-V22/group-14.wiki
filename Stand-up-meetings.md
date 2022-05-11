@@ -28,9 +28,12 @@
 
 * [Week 6](https://docs.google.com/presentation/d/1CeNfLvBzBXaFtsgsRR08Gd3H1b4XLmI4PkVRhA4Vzuc/edit?usp=sharing)
 > Takeaways: Assumptions: Plants will not be created in the modded environment when added through application. 
+
 > We will look into how to handle both lefthanded and righthanded users if we decide that we want to do this.
 > Optimization in camera, sending only the delta( the changing pixels) not the whole picture.
+
 > Address the reasoning behind tank-mode instead of joystick in our documentation.
+
 > Speak with other groups (group 2) to learn more about collision in the modded environment.
 
 
