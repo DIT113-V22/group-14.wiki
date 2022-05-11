@@ -7,7 +7,7 @@
 
 
 * [Week 3](https://docs.google.com/presentation/d/13Jd2fWIVQXkBcEPl1Y6ZvU7sqEql16zCeSsu14ymjFI/edit?usp=sharing)
-> Takeaways: it seems like we are making good progress
+> Takeaways: We are making good progress
 
 
 * [Week 4](https://docs.google.com/presentation/d/11xaebeChlWOzM4dCgleuOOUgkbhMVEk763bJu5k75Kk/edit?usp=sharing)
