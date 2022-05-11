@@ -26,5 +26,8 @@
 
 > Try testing with a physical android phone to allow for the computer to focus on the emulator part
 
+* [Week 6](https://docs.google.com/presentation/d/1CeNfLvBzBXaFtsgsRR08Gd3H1b4XLmI4PkVRhA4Vzuc/edit?usp=sharing)
+> Takeaways:
+
 
 
