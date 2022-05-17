@@ -37,4 +37,9 @@
 > Speak with other groups (group 2) to learn more about collision in the modded environment.
 
 
+* [Week 7](https://docs.google.com/presentation/d/1Qc4_0Tn0nzTf_JuNeNwDq2WBbOyK4n_KOqkuMQBOcuw/edit?usp=sharing)
+> Takeaways:
+
+
+
 
