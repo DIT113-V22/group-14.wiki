@@ -38,7 +38,7 @@
 
 
 * [Week 7](https://docs.google.com/presentation/d/1Qc4_0Tn0nzTf_JuNeNwDq2WBbOyK4n_KOqkuMQBOcuw/edit?usp=sharing)
-> Takeaways:
+> Takeaways: make a use case diagram to know what actors we have and be able to update the user stories, make sure to have at least 2 diagrams for the documentation, focus on the documentation, try to anticipate our weak points for the presentation and adress it
 
 
 
