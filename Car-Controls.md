@@ -1,16 +1,20 @@
 # Description
 
-The car should be receiving and processing commands relayed by the broker in order to perform movements or rotate.
+The car should be receiving and processing commands relayed by the broker from the application in order to perform movements or rotations. The car should move in any direction only when the navigation button is pressed, and stop when the button is released. Lastly when turning the car it needs to spin in place  to make it possible to steer precisely.
 
 # Functional Requirements
-1. The car shall move forward as long as the user tells it to move forward.
-2. The car shall move backwards as long as the user tells it to move backwards.
-3. The car shall rotate right as long as the user tells it to rotate right.
-4. The car shall rotate left as long as the user tells it to rotate left.
-5. The car shall stop when the user is not pressing any button to move or rotate.
+1. The car shall move forward when requested. 
+2. The car shall move backwards when requested. 
+3. The car shall stop when the user is not requesting any movement. 
+4. The car shall rotate right in place when requested. 
+5. The car shall rotate left in place when requested. 
+6. The car shall be able to maintain a speed.
+
 
 # Non-Functional Requirements
-1. The car should process any command from the broker within 5 seconds. 
+1. The car should process any command from the broker in less than 1 second. 
+2. The car should have no delay when receiving the navigation commands.
+
 
 # Assumptions
-1. The car is connected to a broker.
+1. The car is connected to the application through a broker.
