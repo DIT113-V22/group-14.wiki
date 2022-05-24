@@ -1,5 +1,5 @@
 # Description
-To connect the application with the emulator/car we need to use a broker.
+The broker is responsible for creating the communication between the application and the SMCE emulator where the car is displayed. The broker publishes and subscribes back and forth the inputs received between the application and the emulator. 
 
 # Functional Requirements
 1. The broker shall allow the car to subscribe.
@@ -8,8 +8,11 @@ To connect the application with the emulator/car we need to use a broker.
 4. The broker shall allow the application to publish.
 
 
+
 # Non Functional Requirements 
 1. The broker shall relay commands in less than 1 second.
+2. The broker shall communicate the status of the connection without delay.
+
 
 # Assumptions
-1. We assume that the broker is connected to the same network as both the car/emulator and the application.
+1. We assume that the broker is connected to the same network as both the car/emulator (SMCE) and the application.
