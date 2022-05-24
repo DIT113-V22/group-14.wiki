@@ -1,6 +1,7 @@
 # Description
 To be able to showcase the features that are used by the product developed from our team a new environment with custom assets was created. The addition of plants situated in rows and columns simulates the experience a farmer should have while driving around the farm scanning the plants to obtain information about them.
 
+[Link to milestone features](https://github.com/DIT113-V22/group-14/milestone/4)
 
 # Functional Requirements
 1. The emulator shall contain a custom environment.
