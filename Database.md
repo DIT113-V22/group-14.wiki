@@ -1,6 +1,8 @@
 # Description
 In order to be able to save and retrieve information about the plants and the users, the application will be connected to a database. The database should be updated in real time. 
 
+[Link to milestone features](https://github.com/DIT113-V22/group-14/milestone/7)
+
 # Functional Requirements
 1. The database shall contain data for both plants and user accounts.
 2. The database shall be updated with new plants and/or user information.
