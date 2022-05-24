@@ -3,7 +3,11 @@ In order to be able to save and retrieve information about the plants and the us
 
 # Functional Requirements
 1. The database shall contain data for both plants and user accounts.
-2. The database shall allow CRUD operations.
+2. The database shall be updated with new plants and/or user information.
+3. The application shall be able to retrieve information from the database.
+4. The database shall allow the deletion of plant and/or user information.
+5. The application shall be able to create or read information to/from the database.
+
 
 
 # Non Functional Requirements 
