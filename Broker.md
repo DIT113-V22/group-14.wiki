@@ -1,6 +1,8 @@
 # Description
 The broker is responsible for creating the communication between the application and the SMCE emulator where the car is displayed. The broker publishes and subscribes back and forth the inputs received between the application and the emulator. 
 
+[Link to milestone features](https://github.com/DIT113-V22/group-14/milestone/8)
+
 # Functional Requirements
 1. The broker shall allow the car to subscribe.
 2. The broker shall allow the application to subscribe.
