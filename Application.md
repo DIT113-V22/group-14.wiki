@@ -1,6 +1,8 @@
 # Description
 The application is the tool  that allows the user to send commands to the smart car through a  broker. Apart from the main function that is controlling the movements of the car, the app has a login screen that provides security, with user verification and the ability to create new users. The application also allows the user to add new plants manually or automatically via scanning a QR code. Furthermore, the application can retrieve information about plants from the database and display the information in  a table that provides a clear view of the current plant's status. To provide an overview of the garden, the user can also view statistics about the type and status of the plants. 
 
+[Link to milestone features](https://github.com/DIT113-V22/group-14/milestone/3)
+
 # Functional Requirements
 1. The farmer should be able to login into the app.
 2. The app shall allow the user to retrieve a forgotten password.
