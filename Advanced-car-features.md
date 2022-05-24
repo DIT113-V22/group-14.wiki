@@ -1,6 +1,8 @@
 # Description
 The car should be able to move around the environment while avoiding the risk for collisions. Moreover, the car needs to be able to change its velocity at different speeds, which are normal speed, slower or faster. There should also be an automatic mode to drive forwards   so that the user doesn’t have to hold the direction button.
 
+[Link to milestone features](https://github.com/DIT113-V22/group-14/milestone/2)
+
 # Functional Requirements
 1. The car shall be able to detect obstacles in its path.
 2. The car shall stop before reaching a detected obstacle.
