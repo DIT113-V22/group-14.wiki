@@ -2,6 +2,8 @@
 
 The car should be receiving and processing commands relayed by the broker from the application in order to perform movements or rotations. The car should move in any direction only when the navigation button is pressed, and stop when the button is released. Lastly when turning the car it needs to spin in place  to make it possible to steer precisely.
 
+[Link to milestone features](https://github.com/DIT113-V22/group-14/milestone/1)
+
 # Functional Requirements
 1. The car shall move forward when requested. 
 2. The car shall move backwards when requested. 
