@@ -2,6 +2,8 @@
 
 The purpose of documentation is to store the artifacts created during development, keep track of sprint tasks through individual project boards, as well as showcasing the product. A user manual, getting started guide and a video presentation will be included.
 
+[Link to milestone features](https://github.com/DIT113-V22/group-14/milestone/6)
+
 
 # Non Functional Requirements 
 1. Requirements for milestones shall be unambiguous.
