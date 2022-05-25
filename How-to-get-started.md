@@ -99,8 +99,8 @@ Your new database should now contain a few plants and users to get started with.
 ### SmartCar Platform
 * Getting started with the[ SmartCar Platform](https://www.hackster.io/platisd/getting-started-with-the-smartcar-platform-1648ad)
 * Getting started with[ Arduino CLI](https://arduino.github.io/arduino-cli/latest/getting-started/)
+* How to use the [SmartCar Library](https://platisd.github.io/smartcar_shield/)
 * [SmartCar Shield Library](https://www.arduinolibraries.info/libraries/smartcar-shield)
-* How to use the[SmartCar Library](https://platisd.github.io/smartcar_shield/)
 
 ### C++
 * How to use [C++](https://cplusplus.com/)
