@@ -106,4 +106,10 @@ In case the plant information is not accurate, you can retype the plant ID and t
 
 ![Screenshot 2022-05-25 at 15 08 33 Medium 2](https://user-images.githubusercontent.com/90983770/170274032-7401946f-e2c5-4f8a-a907-708562311648.png)
 
+# Sources
+
+[Image-1](https://www.flaticon.com/free-icon/field_3442662)
+
+[Image-2](https://www.flaticon.com/premium-icon/smart-farming_4757547)
+
 
