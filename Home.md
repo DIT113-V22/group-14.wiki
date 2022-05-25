@@ -1,5 +1,11 @@
 Welcome to the group-14 wiki!
 
+
+***
+
+How to get started:
+[Getting started guide]
+
 ***
 
 Milestones:
