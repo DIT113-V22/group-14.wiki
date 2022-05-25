@@ -30,6 +30,8 @@
 
 [Shared documents](https://github.com/DIT113-V22/group-14/wiki/Shared-documents)
 
+[Diagrams](https://github.com/DIT113-V22/group-14/wiki/Diagrams)
+
 
 ***
 ## For developers:
