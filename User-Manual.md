@@ -52,7 +52,7 @@ However, if the authentication fails you can click on the button **”FORGOT PAS
 
 
 
-## **3. MAIN MENU**
+## **3. Main Menu**
 
 ![Screenshot 2022-05-25 at 15 15 11 Medium](https://user-images.githubusercontent.com/90983770/170272672-83c09a27-df9e-4046-8f07-b5cc2d17480b.jpeg)
 
@@ -62,7 +62,7 @@ However, if the authentication fails you can click on the button **”FORGOT PAS
 The main menu is reached after a successful login attempt. Here you can see which modes you can access such as **“INFO”**, **“ADD PLANT”** and **“SCAN”**. They will be further explained in their respective chapters.
 
 
-## **4. SCAN MODE**
+## **4. Scan mode**
 
 ![Screenshot 2022-05-25 at 15 13 18 Small 2](https://user-images.githubusercontent.com/90983770/170272514-f1944785-07cf-450d-897a-3c6beae63dbe.png)
 
