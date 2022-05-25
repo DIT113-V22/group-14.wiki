@@ -18,8 +18,7 @@ The application can be used at any stage in the “setup” of their garden. Far
 
 To be able to use the application, you first need to create an account. This can be done by pressing the **“Join now”** button and filling in the prompted information on the followup screen as shown in the figures below. After ensuring the correctness of the information provided, you can press **“Create account”** and you will receive a confirmation of the account being created. Next, you will be returned to the login screen where the authentication can now happen.
 
-
-![Screenshot 2022-05-25 at 14 18 24 Small](https://user-images.githubusercontent.com/90983770/170262003-d100bee8-f942-4a0d-80e5-ffa337bc0c88.png)
+![Screenshot 2022-05-25 at 16 33 01 Medium](https://user-images.githubusercontent.com/90983770/170290439-a6ca7b0d-f294-4e15-a228-b9450284d6e4.png)
 
 ![Screenshot 2022-05-25 at 16 10 33 Small](https://user-images.githubusercontent.com/90983770/170287202-63e857fc-1226-420b-9237-e825e9c64ce5.png)  ![Screenshot 2022-05-25 at 16 06 50 Small](https://user-images.githubusercontent.com/90983770/170287244-c4c05e0d-25ef-4e72-9f24-854ba2e3c025.png)
 
