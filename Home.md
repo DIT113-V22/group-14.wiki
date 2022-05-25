@@ -32,6 +32,11 @@
 
 [Diagrams](https://github.com/DIT113-V22/group-14/wiki/Diagrams)
 
+***
+## For users:
+
+[User Manual](https://github.com/DIT113-V22/group-14/wiki/User-Manual)
+
 
 ***
 ## For developers:
