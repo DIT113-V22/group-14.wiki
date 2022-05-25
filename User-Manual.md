@@ -64,86 +64,68 @@ _**4.3 Capturing a picture of the camera feed**_
 
 Below the camera feed, you can find the **“TAKE PICTURE”** button which will capture an image of the current camera frame. After this, the application will detect if there are any QR codes in the capture and automatically redirect you to the status update screen.
 
-**5. STATUS UPDATE**
 
-_**5.1 Registering a newly detected plant**_ 
+**5. Status update**
 
-Upon scanning a QR code from a camera feed capture, the application will check if the plant is already registered in the database. A popup window will appear if a new plant ID was found and you can decide to add the plant now by pressing “YES” or leave it for later by pressing “NO”.
+_**5.1. Registering a newly detected plant**_ 
 
+Upon scanning a QR code from a camera feed capture, the application will check if the plant is already registered in the database. A popup window will appear if a new plant ID was found and you can decide to add the plant now by pressing “YES” or leave it for later by pressing “NO”. 
 
-![Screenshot 2022-05-25 at 15 08 33 Small](https://user-images.githubusercontent.com/90983770/170272212-e45bdd62-8195-4d92-b2c1-aeba31a900f5.png)
+![Screenshot 2022-05-25 at 15 08 33 Medium](https://user-images.githubusercontent.com/90983770/170274711-52cd3e9c-beed-4869-821f-45f68113dc29.png)
 
-
-![Screenshot 2022-05-25 at 15 08 33 Medium 2](https://user-images.githubusercontent.com/90983770/170272253-7633a1a5-62ba-4bfc-be54-e4599bcffa44.png)
-
- 
-![Screenshot 2022-05-25 at 15 13 18 Small](https://user-images.githubusercontent.com/90983770/170272351-2b527deb-ec85-4fa5-88bb-7c7a487bb2f6.png)
+![Screenshot 2022-05-25 at 15 08 33 Small](https://user-images.githubusercontent.com/90983770/170274741-a1639c7a-5fda-4d3d-962b-c29119a3598c.png)
 
 
 
 
-When choosing to add a plant now, you will be redirected to the Add plant screen. The ID field is already autofilled from the decoded QR code that was previously scanned. 
 
-To save a new plant, you need to at least add its position by writing the row and the column in the fields on the left side of the screen. The plant species and health status is optional and can be edited at a later time. If you need to check the plant again before creating it, you can do so by pressing the **“GO BACK”** button. Otherwise, the “Plant created!” message will appear when the plant is successfully registered.
+
+
+
+
+
 
 _**5.2. Updating health status of plants**_
 
 
-![Screenshot 2022-05-25 at 15 06 44 1 Small](https://user-images.githubusercontent.com/90983770/170272006-9c028e33-fcca-446d-aff1-8d9a53583278.png)
+![Screenshot 2022-05-25 at 15 06 44 1 Medium](https://user-images.githubusercontent.com/90983770/170274378-5767b8f4-1eb9-4d9a-a766-4c2c332ee745.png)
 
 
-![Screenshot 2022-05-25 at 15 06 44 1 Medium](https://user-images.githubusercontent.com/90983770/170272048-d7436420-623e-434b-a0db-d9ad6f388f31.png)
-
-
-
+![Screenshot 2022-05-25 at 15 06 44 1 Small](https://user-images.githubusercontent.com/90983770/170274411-c543b884-4f58-4270-bae8-9a4361c26bb9.png)
 
 When a registered plant is detected, you are redirected to the Status update screen where you can see the existing information about your plant. You can take a look at the camera feed and update the health status accordingly by pressing the corresponding button. You can then return to the scan mode screen by pressing the “GO BACK” button.
 
 
-**6. MANUALLY ADDING PLANTS** 
+**6. Information and statistics**
 
-A new plant can be added in two ways: 
-Enter a unique 10 digit QR code that will be used to identify the plant OR after scanning an unregistered plant and clicking “YES”, you will be directed to this page where a 10 digit QR code will be generated for that plant.
+The information screen can be reached from the main menu and scan mode. It shows a table that contains all the information about the plants that are in your farm.
+It also has a search field that you can use to filter your table by plant species type or health status.
 
-Fill in the row and column where the plant is located, the species of the plant as well as its health status.
+_**6.1. Filtering information about plants**_
 
-Click the **“SAVE”** button to save the plant information.
-
-
-**7. INFO**
-
+For example, if you would like to see all the tomato plants in your farm, type in “Tomato” in the search bar and the table will only show you information about that plant species. To return, simply press the “GO BACK” button and you will be redirected to the Main menu screen.
 
 ![Screenshot 2022-05-25 at 15 00 54 Medium](https://user-images.githubusercontent.com/90983770/170268349-62445b54-bd39-40be-986e-45e8b420a1b1.png)
 
-The info page has a table that contains all the information about the plants that are in your farm.
-It also has a search field that you can use to filter your search by species type or health status.
+_**6.2. Plant statistics**_
 
-For example, if you would like to see all the tomato plants in your farm, type in “Tomato” in the search bar and the table will only show you information about tomato plants and which row and column they are on.
-
-To get an overview summary on your farm click on the **“STATISTICS”** button.
-
-**8. STATISTICS**
+To get a better overview of the health of your garden you can press the “STATISTICS” button to reach the following screen. Here  you can see the total plant population, types of plant species as well as a pie chart illustrating the different health statuses of your plant. 
 
 ![Screenshot 2022-05-25 at 14 59 47 Medium](https://user-images.githubusercontent.com/90983770/170270043-5070193c-4954-4a39-9c3b-25f5ae4148b2.png)
 
 
 ![Screenshot 2022-05-25 at 14 59 47 Small](https://user-images.githubusercontent.com/90983770/170270076-075de3d8-0f5a-423a-ba93-b4c6452eed31.png)
 
+**7. Manually adding plants**
+
+_**7.1 Updating a registered plant**_
 
 
+In case the plant information is not accurate, you can retype the plant ID and the desired information. To update the changes, you need to press the “SAVE” button. You will be informed that the ID is already registered so that you can make sure the changes will be applied to the desired plant. The message “Plant updated!” will show when the info is updated.
 
+![Screenshot 2022-05-25 at 15 08 33 Small](https://user-images.githubusercontent.com/90983770/170273999-8b6bc19f-fea9-4bea-a375-edb4d613f616.png)
 
-On this page, you can see the total plant population,types of plants you have as well as a pie chart illustrating the different health statuses of your plant. 
-
-
-
-
-
-
-
-
-
-
+![Screenshot 2022-05-25 at 15 08 33 Medium 2](https://user-images.githubusercontent.com/90983770/170274032-7401946f-e2c5-4f8a-a907-708562311648.png)
 
 
 
