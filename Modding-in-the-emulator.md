@@ -28,5 +28,30 @@ To be able to showcase the features that are used by the product developed from 
 # Assumptions
 1. The emulator shall allow the use of our custom assets.
 
+# Assets credits
+1. [Plant pots](https://sketchfab.com/3d-models/plant-fast-modeling-46ad28be676644b1a0bff16e14597132#download)
+2. [Tomato plant](https://sketchfab.com/3d-models/tomato-plant-e0b559690e384fc0a9f3a05913f609c4)
+3. [Farm building](https://sketchfab.com/3d-models/farm-low-poly-116065ff36c64fe9b8e8edcf6c382a50)
+4. [Shed](https://sketchfab.com/3d-models/farm-low-poly-116065ff36c64fe9b8e8edcf6c382a50)
 
+The tomato plant assets were manually edited to mimic different looks/ growth stages of the plants. We did not redistribute them.
+
+Example:
+1. Baby plant
+
+![Screenshot_11](https://user-images.githubusercontent.com/43864105/170294760-89bbf151-77d3-463c-be0f-cc85f517463f.jpg)
+
+2. Sick plant
+
+![Screenshot_12](https://user-images.githubusercontent.com/43864105/170295869-434e6b49-1cde-4aff-936d-5c4270c73d88.jpg)
+
+3. Unripe plant
+
+![Screenshot_13](https://user-images.githubusercontent.com/43864105/170295927-1cd8ae0c-6ee1-4027-84d5-37650250c440.jpg)
+
+
+We also created our own custom signposts that display QR codes. We created 10 unique textures for 10 unique QR codes.
+
+
+![Screenshot_14](https://user-images.githubusercontent.com/43864105/170296522-623f5cea-c1f8-4757-8486-59ddd79ddf70.jpg)
 
