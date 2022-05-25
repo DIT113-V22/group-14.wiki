@@ -31,9 +31,24 @@ _**2.2 Authentication**_
 
 The login attempt can only happen when both fields are filled in with text, otherwise the message “Please enter email and password” will prompt you to retry. In case of a failed authentication, the message “Wrong email or password “ will remind you to check the login information provided. A successful login attempt will redirect you to the menu screen. If the internet connection is lost, the message “Fail to get data” will appear instead, leaving you unable to attempt the authentication unless restoring connection.
 
+![Screenshot 2022-05-25 at 15 42 26 Medium](https://user-images.githubusercontent.com/90983770/170277306-4e59ae15-8814-4aa9-a18a-69d505d38a2f.png)
+
+![Screenshot 2022-05-25 at 15 42 26 Small](https://user-images.githubusercontent.com/90983770/170277369-79ede1a0-23ee-4fa6-bcfc-6c88b8109fbb.png)
+
+
+
+
+
+
 _**2.2.1  Forgot password**_
 
 However, if the authentication fails you can click on the button **”FORGOT PASSWORD”** to request the application to retrieve and fill in the password for you, as long as the correct user name is provided. 
+
+
+![Screenshot 2022-05-25 at 15 16 01 Small](https://user-images.githubusercontent.com/90983770/170277191-2aba2abe-393e-4d7d-b5da-d01fb402ce30.png)
+
+![Screenshot 2022-05-25 at 15 16 01 Medium](https://user-images.githubusercontent.com/90983770/170277234-32d59f00-cb1f-40f4-a33e-769378a5e118.png)
+
 
 
 
