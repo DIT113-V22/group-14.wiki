@@ -1,8 +1,8 @@
-Welcome to the group-14 wiki!
+# Welcome to the group-14 wiki!
 
 ***
 
-Milestones:
+## Milestones:
 
 [Advanced car features](https://github.com/DIT113-V22/group-14/wiki/Advanced-car-features)
 
@@ -21,7 +21,7 @@ Milestones:
 
 
 ***
-Documentation:
+## Documentation:
 
 [How to get started](https://github.com/DIT113-V22/group-14/wiki/How-to-get-started)
 
