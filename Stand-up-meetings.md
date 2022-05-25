@@ -47,6 +47,10 @@ For example, whose responsibility is it to stop the car, the car itself or the a
 
 > Try to anticipate our weak points for the presentation and address it.
 
+* [Week 8](https://docs.google.com/presentation/d/1eQuMWFDzeE9wMMe7V9cOgJksPKRA-K-TigIWAC4z62s/edit)
+> Takeaways: For our search-view problem, one way of going around it could be to add a button above the x to make sure the keyboard does not come up.
+
+> Each issue should be linked to a pull request, where we should find all the commits that where made to fix that issue
 
 
 
