@@ -30,8 +30,7 @@ To be able to use the application, you first need to create an account. This can
 
 The login attempt can only happen when both fields are filled in with text, otherwise the message “Please enter email and password” will prompt you to retry. In case of a failed authentication, the message “Wrong email or password “ will remind you to check the login information provided. A successful login attempt will redirect you to the menu screen. If the internet connection is lost, the message “Fail to get data” will appear instead, leaving you unable to attempt the authentication unless restoring connection.
 
-![Screenshot 2022-05-25 at 15 42 26 Small](https://user-images.githubusercontent.com/90983770/170277369-79ede1a0-23ee-4fa6-bcfc-6c88b8109fbb.png)
-
+![Screenshot 2022-05-25 at 15 42 26 Medium](https://user-images.githubusercontent.com/90983770/170290151-fb8b3f39-544a-4c7b-9ab1-0f02d111b21a.png)
 
 ### _**2.2.1  Forgot password**_
 
@@ -71,8 +70,7 @@ Upon scanning a QR code from a camera feed capture, the application will check i
 
 ![Screenshot 2022-05-25 at 15 08 33 Medium](https://user-images.githubusercontent.com/90983770/170274711-52cd3e9c-beed-4869-821f-45f68113dc29.png)
 
-![Screenshot 2022-05-25 at 15 07 47 Small](https://user-images.githubusercontent.com/90983770/170279144-2549cd40-d0ba-4117-b6d8-f942a10fc429.png)
-
+![Screenshot 2022-05-25 at 15 07 47 Small 2 Medium](https://user-images.githubusercontent.com/90983770/170290017-0ff1fe46-5f12-4a98-87a1-5643d6b26e08.png)
 
 ### _**5.2. Updating health status of plants**_
 
