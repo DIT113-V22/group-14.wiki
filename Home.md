@@ -25,6 +25,8 @@ Documentation:
 
 How to get started: 
 
+User Manual:
+
 [Stand up meetings](https://github.com/DIT113-V22/group-14/wiki/Stand-up-meetings)
 
 [Sprint presentations](https://github.com/DIT113-V22/group-14/wiki/Sprint-presentations)
