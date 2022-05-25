@@ -33,13 +33,13 @@ The login attempt can only happen when both fields are filled in with text, othe
 
 ### _**2.2.1  Forgot password**_
 
-However, if the authentication fails you can click on the button **”FORGOT PASSWORD”** to request the application to retrieve and fill in the password for you, as long as the correct user name is provided. 
+However, if the authentication fails you can click on the button **”FORGOT PASSWORD”** to request the application to retrieve and fill in the password for you, as long as the correct user name is provided.
+ 
+![Screenshot 2022-05-25 at 16 50 10 1 Medium](https://user-images.githubusercontent.com/90983770/170295172-6908921d-86f1-49f6-be08-cc5b33250a8a.png)
+ 
+**3. Main Menu**
 
-![Screenshot 2022-05-25 at 15 16 01 Medium](https://user-images.githubusercontent.com/90983770/170277234-32d59f00-cb1f-40f4-a33e-769378a5e118.png)
-
-## **3. Main Menu**
-
-![Screenshot 2022-05-25 at 15 15 11 Medium](https://user-images.githubusercontent.com/90983770/170272672-83c09a27-df9e-4046-8f07-b5cc2d17480b.jpeg)
+![Screenshot 2022-05-25 at 16 49 21 Medium](https://user-images.githubusercontent.com/90983770/170295336-07a9859f-d7f9-4c89-b0be-86dc2b5410d1.png)
 
 The main menu is reached after a successful login attempt. Here you can see which modes you can access such as **“INFO”**, **“ADD PLANT”** and **“SCAN”**. They will be further explained in their respective chapters.
 
