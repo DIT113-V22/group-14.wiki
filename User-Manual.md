@@ -104,8 +104,7 @@ To get a better overview of the health of your garden you can press the “STATI
 
 In case the plant information is not accurate, you can retype the plant ID and the desired information. To update the changes, you need to press the “SAVE” button. You will be informed that the ID is already registered so that you can make sure the changes will be applied to the desired plant. The message “Plant updated!” will show when the info is updated.
 
-
-![Screenshot 2022-05-25 at 15 08 33 Medium 2](https://user-images.githubusercontent.com/90983770/170274032-7401946f-e2c5-4f8a-a907-708562311648.png)
+![Screenshot 2022-05-25 at 16 23 39 Medium](https://user-images.githubusercontent.com/90983770/170289582-05ef9485-feb0-4be9-934b-83283c3cb4fc.png)
 
 # Sources
 
