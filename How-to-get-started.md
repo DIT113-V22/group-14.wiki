@@ -52,7 +52,7 @@ This is the developer guide for PlantGenie. The aim of this guide is to have all
 ## Getting started:
 1. Clone our repository https://github.com/DIT113-V22/group-14
 
-2. In Android Studio you need to open the application folder and not the whole repository, so click FILE, then OPEN, chose the folder _\group-14\android\PlantholderApplication_
+2. In Android Studio you need to open the application folder and not the whole repository, so click FILE, then OPEN, chose the folder _\group-14\android\PlantGenie_
 
 3. In Android Studio you also need to add a phone to the emulator. First click DEVICE MANAGER along the right edge of the application and then CREATE DEVICE. We used the Pixel 5 during our development with Android API 30. To make sure the application works as intended 30 should be used. Follow the instructions on the screen.
 
