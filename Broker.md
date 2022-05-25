@@ -4,7 +4,7 @@ The broker is responsible for creating the communication between the application
 [Link to milestone features](https://github.com/DIT113-V22/group-14/milestone/8)
 
 # Clarification
-When connecting the application and the emulator we have been using a local host instead of a cloud based host. 
+* When connecting the application and the emulator we have been using a local host instead of a cloud based host. 
 
 # Functional Requirements
 1. The broker shall allow the car to subscribe.
