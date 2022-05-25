@@ -4,6 +4,9 @@ The car should be receiving and processing commands relayed by the broker from t
 
 [Link to milestone features](https://github.com/DIT113-V22/group-14/milestone/1)
 
+# Clarification
+
+
 # Functional Requirements
 1. The car shall move forward when requested. 
 2. The car shall move backwards when requested. 
