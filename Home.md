@@ -23,8 +23,6 @@
 ***
 ## Documentation:
 
-[How to get started](https://github.com/DIT113-V22/group-14/wiki/How-to-get-started)
-
 
 [Stand up meetings](https://github.com/DIT113-V22/group-14/wiki/Stand-up-meetings)
 
@@ -34,3 +32,6 @@
 
 
 ***
+## For developers:
+
+[How to get started](https://github.com/DIT113-V22/group-14/wiki/How-to-get-started)
