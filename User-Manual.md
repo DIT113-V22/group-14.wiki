@@ -21,6 +21,9 @@ To be able to use the application, you first need to create an account. This can
 
 ![Screenshot 2022-05-25 at 14 18 24 Small](https://user-images.githubusercontent.com/90983770/170262003-d100bee8-f942-4a0d-80e5-ffa337bc0c88.png)
 
+![Screenshot 2022-05-25 at 16 10 33 Small](https://user-images.githubusercontent.com/90983770/170287202-63e857fc-1226-420b-9237-e825e9c64ce5.png)  ![Screenshot 2022-05-25 at 16 06 50 Small](https://user-images.githubusercontent.com/90983770/170287244-c4c05e0d-25ef-4e72-9f24-854ba2e3c025.png)
+
+
 ### _**2.2 Authentication**_
 
  After creating the account, you can login by pressing each text field and typing the necessary information and then pressing the **“LOGIN”** button as shown in Figure 1. 
@@ -45,9 +48,7 @@ The main menu is reached after a successful login attempt. Here you can see whic
 
 ## **4. Scan mode**
 
-![Screenshot 2022-05-25 at 15 13 18 Small 2](https://user-images.githubusercontent.com/90983770/170272514-f1944785-07cf-450d-897a-3c6beae63dbe.png)
-
-
+![Screenshot 2022-05-25 at 16 12 36 Medium](https://user-images.githubusercontent.com/90983770/170286935-1ce1b174-d0da-4191-b060-c9e695228716.png)
 
 ### _**4.1 Directional Controls**_
 
