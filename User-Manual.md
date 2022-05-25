@@ -6,16 +6,18 @@ PLANTGENIE USER MANUAL
 
 **1. Application description**
 
-PLANTGENIE is an application that can assist the gardeners and farmers in remotely tracking the health and ripeness of their plants. This is done through the use of a Wi-Fi controlled mini smart car that is capable of obstacle detection using an ultrasonic sensor and QR code decoding through its camera. The app stores the added plants and their information in a cloud database. By using PlantGenie, farmers can save time and energy, as well as have more readily available insight into their plant population.
+PlantGenie is an application that can assist gardeners and farmers in remotely tracking the health and ripeness of their plants. This is done through the use of a Wi-Fi controlled mini smart car that is capable of detecting obstacles using an ultrasonic sensor and decoding QR codes with the help of its camera. The app stores the added plants and their information in a cloud database that is accessible from anywhere and anytime. By using PlantGenie, farmers can save time and energy, as well as have more readily available insight into their plant population and its health.
 
+The application can be used at any stage in the “setup” of their garden. Farmers can add new plants manually into the database, or use the remotely controlled mini smart car to do so, using the QR code scanner. Moreover, the stored plants’ data can be easily modified if the health status or its placement in the garden changes. 
 
-The application can be used at any stage in the “setup” of their garden. Farmers can add new plants manually into the database, or use the remotely controlled mini smart car to do so, using the QR code scanner. Moreover, the stored plants’ data can be easily modified if the health status or its placement in the garden changes. ![](https://cdn-icons.flaticon.com/png/512/4757/premium/4757547.png?token=exp=1653472984~hmac=3ab7da8803a76cb5375aadc5fa660b06)
+![](https://cdn-icons.flaticon.com/png/512/4757/premium/4757547.png?token=exp=1653472984~hmac=3ab7da8803a76cb5375aadc5fa660b06)
 
-**2. Registration**
+**2. User Registration**
 
 _**2.1. Registration**_
 
-To be able to use the application, you first need to create an account. This can be done by pressing the “Join now” button and filling in the prompted information on the followup screen as shown in the figures below. After ensuring the correctness of the information provided, you can press **“Create account”** and you will receive a confirmation of the account being created. Next, you will be returned to the login screen where the authentication can now happen.
+To be able to use the application, you first need to create an account. This can be done by pressing the **“Join now”** button and filling in the prompted information on the followup screen as shown in the figures below. After ensuring the correctness of the information provided, you can press **“Create account”** and you will receive a confirmation of the account being created. Next, you will be returned to the login screen where the authentication can now happen.
+
 
 ![Screenshot 2022-05-25 at 14 18 24 Small](https://user-images.githubusercontent.com/90983770/170262003-d100bee8-f942-4a0d-80e5-ffa337bc0c88.png)
 
@@ -25,15 +27,14 @@ To be able to use the application, you first need to create an account. This can
 
 _**2.2 Authentication**_
 
- 
-
-After creating the account, you can login by pressing each text field and typing the necessary information and then pressing the **“LOGIN”** button as shown in Figure 1. 
+ After creating the account, you can login by pressing each text field and typing the necessary information and then pressing the **“LOGIN”** button as shown in Figure 1. 
 
 The login attempt can only happen when both fields are filled in with text, otherwise the message “Please enter email and password” will prompt you to retry. In case of a failed authentication, the message “Wrong email or password “ will remind you to check the login information provided. A successful login attempt will redirect you to the menu screen. If the internet connection is lost, the message “Fail to get data” will appear instead, leaving you unable to attempt the authentication unless restoring connection.
 
 _**2.2.1  Forgot password**_
 
 However, if the authentication fails you can click on the button **”FORGOT PASSWORD”** to request the application to retrieve and fill in the password for you, as long as the correct user name is provided. 
+
 
 
 **3. MAIN MENU**
@@ -62,7 +63,7 @@ The speed can be adjusted by pressing the bunny or turtle icons on the bottom of
 
 _**4.3 Capturing a picture of the camera feed**_
 
-Below the camera feed, you can find the **“TAKE PICTURE”** button which will capture an image of the current camera frame. After this, the application will detect if there are any QR codes in the capture and automatically redirect you to the status update screen.
+Below the camera feed, you can find the ****“TAKE PICTURE”**** button which will capture an image of the current camera frame. After this, the application will detect if there are any QR codes in the capture and automatically redirect you to the status update screen.
 
 
 **5. Status update**
