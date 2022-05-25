@@ -91,14 +91,9 @@ Upon scanning a QR code from a camera feed capture, the application will check i
 
 ![Screenshot 2022-05-25 at 15 08 33 Small](https://user-images.githubusercontent.com/90983770/170274741-a1639c7a-5fda-4d3d-962b-c29119a3598c.png)
 
+![Screenshot 2022-05-25 at 15 07 47 Small 2](https://user-images.githubusercontent.com/90983770/170279123-1b888a16-826b-40c2-a000-5dbce6436629.png)
 
-
-
-
-
-
-
-
+![Screenshot 2022-05-25 at 15 07 47 Small](https://user-images.githubusercontent.com/90983770/170279144-2549cd40-d0ba-4117-b6d8-f942a10fc429.png)
 
 
 ### _**5.2. Updating health status of plants**_
@@ -142,6 +137,5 @@ In case the plant information is not accurate, you can retype the plant ID and t
 ![Screenshot 2022-05-25 at 15 08 33 Small](https://user-images.githubusercontent.com/90983770/170273999-8b6bc19f-fea9-4bea-a375-edb4d613f616.png)
 
 ![Screenshot 2022-05-25 at 15 08 33 Medium 2](https://user-images.githubusercontent.com/90983770/170274032-7401946f-e2c5-4f8a-a907-708562311648.png)
-
 
 
