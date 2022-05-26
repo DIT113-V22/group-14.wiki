@@ -41,7 +41,7 @@ For example, whose responsibility is it to stop the car, the car itself or the a
 
 
 * [Week 7](https://docs.google.com/presentation/d/1Qc4_0Tn0nzTf_JuNeNwDq2WBbOyK4n_KOqkuMQBOcuw/edit?usp=sharing)
-> Takeaways: Make a use case diagram to know what actors we have and be able to update the user stories.
+> Takeaways: We could make a use case diagram to know what actors we have and be able to update the user stories if we need it.
 
 > Make sure to have at least 2 diagrams for the documentation and focus on the documentation for sprint 4.
 
