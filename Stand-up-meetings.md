@@ -52,5 +52,7 @@ For example, whose responsibility is it to stop the car, the car itself or the a
 
 > Each issue should be linked to a pull request, where we should find all the commits that where made to fix that issue
 
+> Explain how your workflow have evolved during this project
+
 
 
