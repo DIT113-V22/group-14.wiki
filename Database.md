@@ -4,8 +4,8 @@ In order to be able to save and retrieve information about the plants and the us
 [Link to milestone features](https://github.com/DIT113-V22/group-14/milestone/7)
 
 # Clarification
-* We are using a cloud-based database. 
-* The plants in the database are not linked to specific users. We acknowledge that in a released version, all the users should have access to their own database and not see any other farmers' plants. 
+We are using a cloud-based database. 
+The plants in the database are not linked to specific users. We acknowledge that in a released version, all the users should have access to their own database and not see any other farmers' plants. 
 
 
 # Functional Requirements
