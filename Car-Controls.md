@@ -5,7 +5,7 @@ The car should be receiving and processing commands relayed by the broker from t
 [Link to milestone features](https://github.com/DIT113-V22/group-14/milestone/1)
 
 # Clarification
-You can still drive with basic commands using the serial ('f' - forwards, 'l' - left, 'r' - right, 'b' - backwards, 's' and any other key - stop) however we won't implement obstacle detection for this mode as well. 
+For the use case of our application, we have decided upon implementing tank mode for turning, instead of a joystick. This was done in order to have much more precise steering of the smart car, considering the space between plant rows in a garden is usually limited. You can still drive with basic commands using the serial ('f' - forwards, 'l' - left, 'r' - right, 'b' - backwards, 's' and any other key - stop) however we won't implement obstacle detection for this mode as well. 
 
 # Functional Requirements
 1. The car shall move forward when requested. 
