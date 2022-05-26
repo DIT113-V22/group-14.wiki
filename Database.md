@@ -28,3 +28,6 @@ The plants in the database are not linked to specific users. We acknowledge that
 # Assumptions
 1. We assume that the database will be connected with the application.
 2. We assume only authorized users have access to write and read from the database.
+3. We assume that the users will not get hacked. 
+4. We assume that the cloud is always accessible and we therefore do not need a backup for our information.
+5. We assume that our code does not have bugs in it that disrupts the safety measures for the database.
