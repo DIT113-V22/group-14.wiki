@@ -6,6 +6,7 @@ The application is the tool  that allows the user to send commands to the smart 
 # Clarifications
 The "Remember me" functionality will not be correctly implemented within the timeline of this project. At the moment, pressing that button will autofill both text fields with a test user credentials. The reason for having this is for making manual testing of the entire application faster.
 The "Forgot password" on the other hand, works by filling in the password field with the matching password for the username that was provided. This will not be improved upon due to lack of time.
+
 Also, once a plant has been registered, it cannot be deleted, only updated. In a real garden, the QR codes could be reused from old plants.
 Plants will not be created in the modded environment when added through the application.
 
