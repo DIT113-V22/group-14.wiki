@@ -61,7 +61,7 @@ This is the developer guide for PlantGenie. The aim of this guide is to have all
 5. To export our custom environment you need to open our map in Godot. To do this start Godot and click SCAN and select the folder _/group-14/GODOT/custom-garden-environment._ To export the map click PROJECT, then EXPORT and then EXPORT PCK/ZIP.
 For more information see SMCE WIKI [Link](https://github.com/ItJustWorksTM/smce-gd/wiki)
 
-6. You need to move the exported zip to the Godot mod folder. This can be found in the _appdata_ folder in _\AppData\Roaming\Godot\app_userdata\SMCE\mods_ 
+6. You need to move the exported zip to the Godot mod folder. This can be found in the _appdata_ folder in _%APPDATA%\Godot\app_userdata\SMCE\mods_ 
 This folder shall only contain one zip file or it will not work.
 
 7. To get started in SMCE click START FRESH and then open the menu by clicking the = sign to the top left. Open the dropdown menu named WORLD and choose _plant_garden/main_plant_garden_. The screen should change to another environment and you can click the + sign to the left. Here click ADD NEW in the top left and navigate to the repository folder _/group-14/arduino/smartcar/_ where you open _smartcar.ino_. Select the added sketch and press SELECT.
