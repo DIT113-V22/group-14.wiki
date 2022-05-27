@@ -38,6 +38,8 @@ We have built an application that can assist gardeners and farmers in tracking t
 
 [Diagrams](https://github.com/DIT113-V22/group-14/wiki/Diagrams)
 
+[Demo Video](https://github.com/DIT113-V22/group-14/wiki/Demo-video)
+
 ***
 ## For users:
 
