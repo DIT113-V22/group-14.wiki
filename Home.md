@@ -1,4 +1,10 @@
-# Welcome to the group-14 wiki!
+# Welcome to the Plant Genie wiki!
+
+We have built an application that can assist gardeners and farmers in tracking the health and ripeness status of plants with the help of a smart car that will help to reduce food wastage! To read more about our product, please visit our [product information.](https://github.com/DIT113-V22/group-14#what-are-we-going-to-create) 
+
+![field](https://user-images.githubusercontent.com/43864105/160417539-6d0dca70-90d3-4687-89ff-4b0266f12a33.png)
+
+[Logo Source](https://www.flaticon.com/free-icon/field_3442662)
 
 ***
 
