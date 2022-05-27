@@ -97,9 +97,13 @@ To get a better overview of the health of your garden you can press the “STATI
 
 ## **7. Manually adding plants**
 
-### _**7.1 Updating a registered plant**_
+### _**7.1 Adding a plant**_
 
-In case the plant information is not accurate, you can retype the plant ID and the desired information. To update the changes, you need to press the “SAVE” button. You will be informed that the ID is already registered so that you can make sure the changes will be applied to the desired plant. The message “Plant updated!” will show when the info is updated.
+If you need to add a new plant manually to your farm you can type in the id, row and column. These three are mandatory so that you can prepare the pots with qr codes before you add plants into them if you want. If you also know the type of plant and the health status you can choose them in the scroll-down menu. Press "SAVE" and your plant will be stored in the database. 
+
+### _**7.2 Updating a registered plant**_
+
+In case the plant information is not accurate, you can type the plant ID and the desired information. To update the changes, you need to press the “SAVE” button. You will be informed that the ID is already registered so that you can make sure the changes will be applied to the desired plant. The message “Plant updated!” will show when the info is updated.
 
 ![Screenshot 2022-05-25 at 16 23 39 Medium](https://user-images.githubusercontent.com/90983770/170289582-05ef9485-feb0-4be9-934b-83283c3cb4fc.png)
 
