@@ -54,7 +54,7 @@ The scan mode allows you to control a Smartcar through your garden with the help
 
 ### _**4.2 Speed Controls**_
 
-The speed can be adjusted by pressing the bunny or turtle icons on the bottom of the screen for fast respectively slow speed. The car can also drive itself forward at normal speed by pressing the “AUTO” button. To disable this mode, simply press the button again. Each pressed button will be highlighted so that you can tell what is being actively pressed/toggled.
+The speed can be adjusted by pressing the bunny or turtle icons on the bottom of the screen for fast respectively slow speed. The car can also drive itself forward by pressing the “AUTO” button, at any desired speed by selecting or not the bunny or turtle. To disable the "AUTO" mode, simply press the button again, or any other direction button. Each pressed button will be highlighted so that you can tell what is being actively pressed/toggled.
 
 ### _**4.3 Capturing a picture of the camera feed**_
 
