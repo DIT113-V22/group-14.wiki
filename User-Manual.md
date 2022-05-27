@@ -99,7 +99,7 @@ To get a better overview of the health of your garden you can press the “STATI
 
 ### _**7.1 Adding a plant**_
 
-If you need to add a new plant manually to your farm you can type in the id, row and column. These three are mandatory so that you can prepare the pots with qr codes before you add plants into them if you want. If you also know the type of plant and the health status you can choose them in the scroll-down menu. Press "SAVE" and your plant will be stored in the database. 
+If you need to add a new plant manually to your farm you can type in the id, row and column. These three are mandatory so that you can prepare the pots with qr codes before you add plants into them if you want. If you also know the type of plant and the health status you can choose them in the scroll-down menu. Press "SAVE" and your plant will be stored in the database. The message “Plant created!” will show when the plant is created.
 
 ![Screenshot 2022-05-25 at 15 07 47 Small 2 Medium](https://user-images.githubusercontent.com/90983770/170295858-e46aff0a-3aea-4e96-b7bd-e80949f90158.png)
 
