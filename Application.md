@@ -10,6 +10,8 @@ The "Forgot password" on the other hand, works by filling in the password field 
 Also, once a plant has been registered, it cannot be deleted, only updated. In a real garden, the QR codes could be reused from old plants.
 Plants will not be created in the modded environment when added through the application.
 
+For showcasing our product we choose to have a scroll-down menu for three different kinds of plants: Tomato, Grapes and Apples. In a released version there would be more alternatives, or even a place where the farmer could add their own type of plants but with restrictions so that it would work to store them in the database. 
+
 # Functional Requirements
 1. The farmer should be able to login into the app.
 2. The app shall allow the user to retrieve a forgotten password.
