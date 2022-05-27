@@ -2,6 +2,7 @@ To offer a better understanding of our project we created three diagrams (a high
 
 ## Class Diagram
 This high level diagram shows the architecture used for our software. 
+
 ![Class Diagram](https://user-images.githubusercontent.com/11033735/170294475-caabbfae-5799-4b19-b920-b5126430b851.png)
 
 
