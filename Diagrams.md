@@ -12,4 +12,5 @@ To offer a better understanding of our project we created three diagrams (a high
 # Hardware Architecture
 
 ## Component Diagram
-![Hardware Component Diagram]
+![Hardware architecture drawio](https://user-images.githubusercontent.com/86784777/170744818-95c752b9-293d-474f-9c00-53030306883b.png)
+
