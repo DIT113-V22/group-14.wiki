@@ -20,7 +20,7 @@ We have built an application that can assist gardeners and farmers in tracking t
 
 [Database](https://github.com/DIT113-V22/group-14/wiki/Database)
 
-[Documentation](https://github.com/DIT113-V22/group-14/wiki/Documentation--Finalization)
+[Documentation](https://github.com/DIT113-V22/group-14/wiki/Documentation)
 
 [Modding in the emulator](https://github.com/DIT113-V22/group-14/wiki/Modding-in-the-emulator)
 
